@@ -2,3 +2,5 @@ venv/
 .venv-test/
 .idea/
 .github/
+dist/
+src/bdew_api.egg-info

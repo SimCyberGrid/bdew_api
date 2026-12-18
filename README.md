@@ -1,6 +1,17 @@
 # bdew_api
 
-Python-Paket zur Kommunikation mit der BDEW-Schnittstelle. Es stellt eine `BDEW`-Klasse bereit, mit der Steuerungsanfragen und Statusmeldungen zwischen zwei Netzwerkteilnehmern (AEMT und PEMT) gesendet werden können.
+Python-Paket zur Kommunikation mit der BDEW-Schnittstelle. Es stellt eine `BDEW`-Klasse bereit, mit der 
+Steuerungsanfragen und Statusmeldungen zwischen zwei Netzwerkteilnehmern (AEMT und PEMT) gesendet werden können.
+
+
+Dieses Package wurde im Rahmen des Projekts [SimCyberGrid](https://github.com/SimCyberGrid) entwickelt.
+
+Implementierung nach 
+[BNetzA-Beschluss BK6-22-128](https://www.bundesnetzagentur.de/DE/Beschlusskammern/1_GZ/BK6-GZ/2022/BK6-22-128/BK6-22-128_Beschluss.html)
+zum [Universalbestellprozess](https://edi-energy.github.io/api-electricity/aktuell-gueltig/).
+
+Version 1.0b [konsolidierte Lesefassung](https://bdew-mako.de/pdf/API_Guideline_1_0b_Fehlerkorrektur_20261119.pdf) mit 
+Fehlerkorrekturen (Stand: 19.11.2026).
 
 ## Inhaltsverzeichnis
 
